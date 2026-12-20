@@ -139,3 +139,4 @@ with open('/input/' + name, 'rb') as f:
     data = f.read().rstrip(b'\r\n')
 with open('/output/' + name.rsplit('.', 1)[0] + '.out', 'wb') as f:
     f.write(encode(data))
+# SWAR bigint run-length encoder, 24 KiB blocks, sentinel digit compaction.
